@@ -1,6 +1,6 @@
 cask "paddock" do
-  version "0.1.1"
-  sha256 "434278bbe0da72d66979ef664bb833ab47f8da9b2ce7dcc331bcf1a5aa35527a"
+  version "0.1.2"
+  sha256 "884a31a8493ea733a7d4f1b22f922d8833e8b399e72e87ffac167744e3ba986a"
 
   url "https://github.com/patbonecrusher/paddock/releases/download/v#{version}/Paddock-#{version}.zip"
   name "Paddock"
